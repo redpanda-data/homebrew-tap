@@ -5,13 +5,13 @@
 class Rpai < Formula
   desc "Redpanda AI CLI — manage LLM providers, MCP servers, and connections"
   homepage "https://redpanda.com"
-  version "0.2.143"
+  version "0.2.144"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-darwin-amd64/0.2.143/rpai_darwin_amd64.tar.gz"
-      sha256 "d9894d53806c0cb3c6e9cf2ccaf3e3b0c6a3112255ac934d7c27dfcbc7e36c65"
+      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-darwin-amd64/0.2.144/rpai_darwin_amd64.tar.gz"
+      sha256 "d3c4e2fa595d2afa97bababd0ef213b4911518a773a907c1ad8f35b0937b1d60"
 
       define_method(:install) do
         libexec.install "rpai"
@@ -21,8 +21,8 @@ class Rpai < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-darwin-arm64/0.2.143/rpai_darwin_arm64.tar.gz"
-      sha256 "9ced84b3db638e5be56d84ee098e92c44c5d87ff7f745b7109bdba7fb1a41b78"
+      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-darwin-arm64/0.2.144/rpai_darwin_arm64.tar.gz"
+      sha256 "67c378d7f6841b151f1b512b9ae09c83e948bb1d899bcf5d10a011173d23f244"
 
       define_method(:install) do
         libexec.install "rpai"
@@ -35,8 +35,8 @@ class Rpai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-linux-amd64/0.2.143/rpai_linux_amd64.tar.gz"
-      sha256 "8250ed7468dea194e93e20e4a7a7b654c1a48ec7098e2353ab513d3b5c30ac9b"
+      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-linux-amd64/0.2.144/rpai_linux_amd64.tar.gz"
+      sha256 "063cd5bacfc93324be4f4928407e78b008fb8ed8ad381d1c5fbced2be9f17b2b"
       define_method(:install) do
         libexec.install "rpai"
         bin.install_symlink libexec/"rpai" => "rpai"
@@ -45,8 +45,8 @@ class Rpai < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-linux-arm64/0.2.143/rpai_linux_arm64.tar.gz"
-      sha256 "611dfa68ee635a0206413bd5cdb2381a7f921800c142b4ce970086282abd8254"
+      url "https://artifacts-public.pkg.redpanda.com/artifacts/packages/rpk-plugins-production/rpai-linux-arm64/0.2.144/rpai_linux_arm64.tar.gz"
+      sha256 "bbe6c656c95a4d25afb0c22360a0aa52110edcb096eb654e01d2399ba8a80194"
       define_method(:install) do
         libexec.install "rpai"
         bin.install_symlink libexec/"rpai" => "rpai"
