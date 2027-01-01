@@ -5,27 +5,27 @@
 class Redpanda < Formula
   desc "Redpanda CLI & toolbox"
   homepage "https://redpanda.com"
-  version "26.3.2"
+  version "26.3.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://rpk.redpanda.com/v26.3.2/rpk-darwin-amd64.zip"
-      sha256 "ed57460ddf1e651f6c27c861216231b0ca245dbe1a6303519e74aaa00e7358a4"
+      url "https://rpk.redpanda.com/v26.3.3/rpk-darwin-amd64.zip"
+      sha256 "6a1715f654da77255fd752fc7659ad674ed336a2fcca1815d8202e6d02d82bf7"
     end
     if Hardware::CPU.arm?
-      url "https://rpk.redpanda.com/v26.3.2/rpk-darwin-arm64.zip"
-      sha256 "619a751f2c16b49d7ddf583cf1540cf2ccc35f819d848a658e2ab1df8d2cf60a"
+      url "https://rpk.redpanda.com/v26.3.3/rpk-darwin-arm64.zip"
+      sha256 "4f00b812b42725bb2562c0fefa2b9b06113cc1ea6ca2f40f4197580ec297f8a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://rpk.redpanda.com/v26.3.2/rpk-linux-arm64.zip"
-      sha256 "c3c0b7f3c01ac7a5fab66daa3aaa1941a8fc67be7077ecb8a774432eed3e3b08"
+      url "https://rpk.redpanda.com/v26.3.3/rpk-linux-arm64.zip"
+      sha256 "66498d4ca2f6031309e1b56dba4fd45c822cf0ce6f31043dce7853d03bafbde3"
     end
     if Hardware::CPU.intel?
-      url "https://rpk.redpanda.com/v26.3.2/rpk-linux-amd64.zip"
-      sha256 "b0fc2cc5d3064e0752f0f7fa46cc6776fa22ddcb40cae0df9d9f323996fa62a7"
+      url "https://rpk.redpanda.com/v26.3.3/rpk-linux-amd64.zip"
+      sha256 "6a2a918f4f00de6cb724352cede780c4eff258f081745763bfcda5a6addcc3cd"
     end
   end
 
